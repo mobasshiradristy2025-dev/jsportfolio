@@ -1,0 +1,95 @@
+
+    
+        :root {
+            --primary: #d63384;      /* Bootstrap Pink */
+            --primary-hover: #b82b6f; /* Darker Pink for hover effects */
+            --light-gray: #fdf2f7;   /* Soft pinkish light-gray */
+        }
+
+        /* Brand Colors */
+        .navbar-brand span, .footer-brand span {
+            color: var(--primary) !important;
+            -webkit-text-fill-color: var(--primary) !important;
+        }
+
+        /* Buttons */
+        .btn-primary, .btn-light {
+            background-color: var(--primary) !important;
+            border-color: var(--primary) !important;
+            color: #fff !important;
+            padding: 10px 24px;
+            border-radius: 6px;
+            text-decoration: none;
+            display: inline-block;
+        }
+        
+        .btn-primary:hover, .btn-light:hover {
+            background-color: var(--primary-hover) !important;
+            border-color: var(--primary-hover) !important;
+        }
+
+        .btn-outline {
+            color: var(--primary);
+            border: 2px solid var(--primary);
+            background: transparent;
+            padding: 8px 24px;
+            border-radius: 6px;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s ease;
+        }
+
+        .btn-outline:hover {
+            background-color: var(--primary);
+            color: #fff;
+        }
+
+        /* Text Highlights & Icons */
+        .section-title span, .hero-title span {
+            color: var(--primary);
+        }
+
+        .icon, .mission-icon, .fa-check-circle {
+            color: var(--primary) !important;
+        }
+
+        /* Badges & Accents */
+        .hero-badge {
+            background-color: var(--light-gray);
+            color: var(--danger);
+            padding: 8px 16px;
+            border-radius: 30px;
+            display: inline-block;
+            margin-bottom: 15px;
+            font-weight: 500;
+        }
+
+        .exp-badge {
+            background-color: var(--l);
+            color: white;
+        }
+
+        .title-line {
+            height: 4px;
+            width: 50px;
+            background-color: var(--success);
+            margin-bottom: 10px;
+            border-radius: 2px;
+        }
+
+        .nav-link.active, .nav-link:hover {
+            color: var(--info) !important;
+        }
+
+        .footer-links a:hover, .footer-social a:hover {
+            color: var(--warining) !important;
+        }
+        
+        #back-to-top {
+            background-color: var(--danger);
+            color: #fff;
+            border: none;
+        }
+        #back-to-top:hover {
+            background-color: var(--warining);
+        }

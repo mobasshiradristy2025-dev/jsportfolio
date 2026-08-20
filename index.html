@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Alex Johnson - Professional Web Developer & Designer Portfolio. Expert in HTML, CSS, JavaScript and modern frameworks.">
+    <meta name="keywords" content="web developer, designer, portfolio, freelancer, HTML, CSS, JavaScript">
+    <title>Personal Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style1.css">
+
+    
+    </style>
+</head>
+
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar navbar-expand-lg bg-secondary shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-3 color=--dark href="index.html">Dristy<span>.</span>WEB</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+                <ul class="navbar-nav gap-3 fw-medium">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="service.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== HERO BANNER CAROUSEL ===== -->
+    <section id="heroCarousel" class="carousel slide carousel-fade py-5" data-bs-ride="carousel" data-bs-interval="5000">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+        </div>
+        <div class="carousel-inner">
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+                <div class="hero-slide hero-slide-1">
+                    <div class="container">
+                        <div class="row align-items-center min-vh-75">
+                            <div class="col-lg-6 py-5">
+                                <div class="hero-content animate-fadeInLeft">
+                                    <span class="hero-badge">Welcome</span>
+                                    <h1 class="hero-title display-4 fw-bold mb-3">Hi, I'm <span>Mobasshira Akter Dristy</span></h1>
+                                    <p class="hero-desc lead mb-4 text-secondary">A passionate Web Developer crafting beautiful, responsive, and high-performance digital experiences that make an impact.</p>
+                                    <div class="hero-btns d-flex gap-3 mb-5">
+                                        <a href="portfolio.html" class="btn-primary">This is my work</a>
+                                        <a href="contact.html" class="btn-outline">Hire Me</a>
+                                    </div>
+                                    <div class="hero-stats d-flex gap-4">
+                                        <div class="hero-stat border-end pe-4">
+                                            <span class="number fs-3 fw-bold text-dark d-block">1+</span>
+                                            <span class="label text-muted">Years Exp.</span>
+                                        </div>
+                                        <div class="hero-stat border-end pe-4">
+                                            <span class="number fs-3 fw-bold text-dark d-block">40</span>
+                                            <span class="label text-muted">Projects</span>
+                                        </div>
+                                        <div class="hero-stat">
+                                            <span class="number fs-3 fw-bold text-dark d-block">80+</span>
+                                            <span class="label text-muted">Clients</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-6 text-center">
+                                <div class="hero-image-wrap animate-fadeInRight">
+                                    <img src="pic.webp" class="img-fluid rounded shadow" alt="Mobasshira Akter Dristy" loading="lazy">
+                                </div>
+                            </div>
+                        </div> 
+                    </div>
+                </div>
+            </div>
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+                <div class="hero-slide hero-slide-2">
+                    <div class="container">
+                        <div class="row align-items-center min-vh-75">
+                            <div class="col-lg-6 py-5">
+                                <div class="hero-content">
+                                    <span class="hero-badge">Looking my website</span>
+                                    <h1 class="hero-title display-4 fw-bold mb-3"> DRISTY<span>Something</span> SpecialExperiences</h1>
+                                    <p class="hero-desc lead mb-4 text-secondary">I transform ideas into stunning visual experiences with pixel-perfect designs and seamless user interactions.</p>
+                                    <div class="hero-btns d-flex gap-3">
+                                        <a href="service.html" class="btn-primary">My Services</a>
+                                        <a href="about.html" class="btn-outline">Learn More</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-6 text-center">
+                                <div class="hero-image-wrap">
+                                    <img src="picture.jpg" class="img-fluid rounded shadow" alt="Design Work" loading="lazy">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Slide 3 -->
+            <div class="carousel-item">
+                <div class="hero-slide hero-slide-3">
+                    <div class="container">
+                        <div class="row align-items-center min-vh-75">
+                            <div class="col-lg-6 py-5">
+                                <div class="hero-content">
+                                    <span class="hero-badge">&#128640; Let's Work Together</span>
+                                    <h1 class="hero-title display-4 fw-bold mb-3">Turn Your <span>Vision</span> Into Reality</h1>
+                                    <p class="hero-desc lead mb-4 text-secondary">Ready to take your online presence to the next level? Let's build something extraordinary together.</p>
+                                    <div class="hero-btns d-flex gap-3">
+                                        <a href="contact.html" class="btn-primary">Get In Touch</a>
+                                        <a href="service.html" class="btn-outline">View Services</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-6 text-center">
+                                <div class="hero-image-wrap">
+                                    <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=400&h=400&fit=crop" class="img-fluid rounded shadow" alt="Work Together" loading="lazy">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon bg-dark rounded-circle p-3"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon bg-dark rounded-circle p-3"></span>
+        </button>
+    </section>
+
+    <!-- ===== ABOUT ME SECTION ===== -->
+    <section class="about-section py-5 bg-light">
+        <div class="container py-4">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-5">
+                    <div class="about-img-wrap position-relative reveal">
+                        <img src="picture.jpg" class="img-fluid rounded shadow" alt="About Me">
+                        <div class="exp-badge position-absolute bottom-0 start-0 m-4 p-3 rounded text-center shadow-lg">
+                            <span class="num fs-2 fw-bold d-block">1 year</span>
+                            <span class="txt small">Years of<br>Experience</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <div class="about-info reveal">
+                        <div class="title-line"></div>
+                        <h2 class="section-title display-5 fw-bold mb-2">About <span>Me</span></h2>
+                        <p class="section-subtitle text-secondary mb-4">Passionate developer with a love for clean code</p>
+                        
+                        <p class="mb-3">Hello! I'm Mobasshira Akter Dristy, a Full-Stack Web Developer and UI/UX Designer based in Dhaka, Bangladesh. I specialize in creating modern, responsive websites and web applications that deliver exceptional user experiences.</p>
+                        <p class="mb-4">With professional experience, I've worked with clients across the globe, from startups to established enterprises. My passion lies in turning complex problems into simple, beautiful, and intuitive solutions.</p>
+                        
+                        <div class="row g-3 mt-2">
+                            <div class="col-sm-6">
+                                <div class="p-3 bg-white rounded shadow-sm d-flex align-items-center">
+                                    <i class="fas fa-check-circle fs-5"></i>
+                                    <strong class="ms-2">HTML5 / CSS3</strong>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="p-3 bg-white rounded shadow-sm d-flex align-items-center">
+                                    <i class="fas fa-check-circle fs-5"></i>
+                                    <strong class="ms-2">JavaScript / React</strong>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="p-3 bg-white rounded shadow-sm d-flex align-items-center">
+                                    <i class="fas fa-check-circle fs-5"></i>
+                                    <strong class="ms-2">Bootstrap / Tailwind</strong>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="p-3 bg-white rounded shadow-sm d-flex align-items-center">
+                                    <i class="fas fa-check-circle fs-5"></i>
+                                    <strong class="ms-2">Node.js / PHP</strong>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mt-5 d-flex gap-3">
+                            <a href="about.html" class="btn-primary">Read More</a>
+                            <a href="contact.html" class="btn-outline">Contact Me</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== MISSION & VISION ===== -->
+    <section class="mission-section py-5">
+        <div class="container py-4">
+            <div class="text-center mb-5 reveal">
+                <div class="title-line mx-auto"></div>
+                <h2 class="section-title display-5 fw-bold mb-2">Mission & <span>Vision</span></h2>
+                <p class="section-subtitle text-secondary">What drives me and where I'm headed</p>
+            </div>
+            <div class="row g-4 text-center">
+                <div class="col-md-4">
+                    <div class="mission-card p-4 bg-white rounded shadow-sm h-100 reveal border-top border-3 border-danger" style="border-color: var(--primary) !important;">
+                        <div class="mission-icon fs-1 mb-3">&#127919;</div>
+                        <h4 class="fw-bold mb-3">My Mission</h4>
+                        <p class="text-secondary">To deliver exceptional digital solutions that empower businesses and individuals to achieve their goals through innovative web development and thoughtful design.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="mission-card p-4 bg-white rounded shadow-sm h-100 reveal border-top border-3 border-danger" style="border-color: var(--primary) !important;">
+                        <div class="mission-icon fs-1 mb-3">&#128301;</div>
+                        <h4 class="fw-bold mb-3">My Vision</h4>
+                        <p class="text-secondary">To become a globally recognized web developer and designer known for creating impactful, accessible, and beautiful digital experiences that make a real difference.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="mission-card p-4 bg-white rounded shadow-sm h-100 reveal border-top border-3 border-danger" style="border-color: var(--primary) !important;">
+                        <div class="mission-icon fs-1 mb-3">&#128176;</div>
+                        <h4 class="fw-bold mb-3">My Values</h4>
+                        <p class="text-secondary">Quality, integrity, and continuous improvement. I believe in building long-term relationships with clients based on trust, transparency, and delivering results that exceed expectations.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SERVICE LIST SECTION ===== -->
+    <section class="home-services-section py-5 bg-light">
+        <div class="container py-4">
+            <div class="text-center mb-5 reveal">
+                <div class="title-line mx-auto"></div>
+                <h2 class="section-title display-5 fw-bold mb-2">What I <span>Do</span></h2>
+                <p class="section-subtitle text-secondary">Services I offer to bring your vision to life</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4 col-sm-6">
+                    <div class="service-card-home p-4 bg-white rounded shadow-sm h-100 text-center reveal">
+                        <i class="fas fa-laptop-code icon fs-1 mb-3"></i>
+                        <h5 class="fw-bold mb-3">Web Development</h5>
+                        <p class="text-secondary">Building fast, scalable, and secure web applications using modern technologies and best practices.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <div class="service-card-home p-4 bg-white rounded shadow-sm h-100 text-center reveal">
+                        <i class="fas fa-palette icon fs-1 mb-3"></i>
+                        <h5 class="fw-bold mb-3">UI/UX Design</h5>
+                        <p class="text-secondary">Creating stunning interfaces with intuitive user experiences that convert visitors into customers.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <div class="service-card-home p-4 bg-white rounded shadow-sm h-100 text-center reveal">
+                        <i class="fas fa-mobile-alt icon fs-1 mb-3"></i>
+                        <h5 class="fw-bold mb-3">Responsive Design</h5>
+                        <p class="text-secondary">Ensuring your website looks and works perfectly on all devices, from desktops to smartphones.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <div class="service-card-home p-4 bg-white rounded shadow-sm h-100 text-center reveal">
+                        <i class="fas fa-search icon fs-1 mb-3"></i>
+                        <h5 class="fw-bold mb-3">SEO Optimization</h5>
+                        <p class="text-secondary">Optimizing your website to rank higher in search engines and attract more organic traffic.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <div class="service-card-home p-4 bg-white rounded shadow-sm h-100 text-center reveal">
+                        <i class="fas fa-shopping-cart icon fs-1 mb-3"></i>
+                        <h5 class="fw-bold mb-3">E-Commerce</h5>
+                        <p class="text-secondary">Developing powerful online stores with seamless shopping experiences and secure payment gateways.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <div class="service-card-home p-4 bg-white rounded shadow-sm h-100 text-center reveal">
+                        <i class="fas fa-headset icon fs-1 mb-3"></i>
+                        <h5 class="fw-bold mb-3">Maintenance & Support</h5>
+                        <p class="text-secondary">Providing ongoing technical support, updates, and maintenance to keep your website running smoothly.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-5">
+                <a href="service.html" class="btn-primary">View All Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CLIENT FEEDBACK SECTION ===== -->
+    <section class="feedback-section py-5 bg-dark text-white">
+        <div class="container py-4">
+            <div class="text-center mb-5 reveal">
+                <div class="title-line mx-auto bg-white"></div>
+                <h2 class="section-title display-5 fw-bold mb-2 text-white">Client <span style="color: var(--primary) !important;">Feedback</span></h2>
+                <p class="section-subtitle text-light">What my clients say about working with me</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="testimonial-card p-4 bg-secondary bg-opacity-25 rounded h-100 reveal">
+                        <div class="star-rating text-warning mb-3">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                        <div class="testimonial-quote fs-1 opacity-25 mb-2" style="line-height: 0.5;">"</div>
+                        <p class="mb-4 fst-italic">Alex delivered an outstanding website that exceeded all our expectations. The attention to detail and responsiveness throughout the project was remarkable. Highly recommended!</p>
+                        <div class="testimonial-author d-flex align-items-center">
+                            <div class="avatar-placeholder bg-white text-dark rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 50px; height: 50px;">&#128100;</div>
+                            <div>
+                                <span class="name d-block fw-bold">Sarah Mitchell</span>
+                                <span class="role small text-light">CEO, TechStart Inc.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testimonial-card p-4 bg-secondary bg-opacity-25 rounded h-100 reveal">
+                        <div class="star-rating text-warning mb-3">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                        <div class="testimonial-quote fs-1 opacity-25 mb-2" style="line-height: 0.5;">"</div>
+                        <p class="mb-4 fst-italic">Working with Dristy was a pleasure. The project was completed on time, within budget, and the quality of work was exceptional. Our online sales increased significantly after the redesign.</p>
+                        <div class="testimonial-author d-flex align-items-center">
+                            <div class="avatar-placeholder bg-white text-dark rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 50px; height: 50px;">&#128104;</div>
+                            <div>
+                                <span class="name d-block fw-bold">James Rodriguez</span>
+                                <span class="role small text-light">Founder, ShopEase</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testimonial-card p-4 bg-secondary bg-opacity-25 rounded h-100 reveal">
+                        <div class="star-rating text-warning mb-3">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                        <div class="testimonial-quote fs-1 opacity-25 mb-2" style="line-height: 0.5;">"</div>
+                        <p class="mb-4 fst-italic">Dristy is a true professional. The portfolio website they built for our firm is absolutely stunning and has helped us win several new clients. Five stars without hesitation!</p>
+                        <div class="testimonial-author d-flex align-items-center">
+                            <div class="avatar-placeholder bg-white text-dark rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 50px; height: 50px;">&#128105;</div>
+                            <div>
+                                <span class="name d-block fw-bold">min</span>
+                                <span class="role small text-light">Marketing Director, CreativeHub</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="bg-danger text-white border-top border-secondary">
+        <div class="footer-top py-5">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-lg-4 col-md-6">
+                        <span class="footer-brand fs-4 fw-bold mb-3 d-block">Dristy<span>.</span>WEB</span>
+                        <p class="footer-desc text-secondary mb-4">A passionate web developer dedicated to crafting beautiful, functional, and high-performance digital experiences for clients worldwide.</p>
+                        <div class="footer-social d-flex gap-3">
+                            <a href="#" aria-label="Facebook" class="text-white text-decoration-none fs-5"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" aria-label="Twitter" class="text-white text-decoration-none fs-5"><i class="fab fa-twitter"></i></a>
+                            <a href="#" aria-label="LinkedIn" class="text-white text-decoration-none fs-5"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" aria-label="GitHub" class="text-white text-decoration-none fs-5"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-6">
+                        <h6 class="footer-heading fw-bold mb-4">Quick Links</h6>
+                        <ul class="footer-links list-unstyled">
+                            <li class="mb-2"><a href="index.html" class="text-secondary text-decoration-none"><i class="fas fa-chevron-right me-2 small"></i>Home</a></li>
+                            <li class="mb-2"><a href="about.html" class="text-secondary text-decoration-none"><i class="fas fa-chevron-right me-2 small"></i>About</a></li>
+                            <li class="mb-2"><a href="portfolio.html" class="text-secondary text-decoration-none"><i class="fas fa-chevron-right me-2 small"></i>Portfolio</a></li>
+                            <li class="mb-2"><a href="service.html" class="text-secondary text-decoration-none"><i class="fas fa-chevron-right me-2 small"></i>Services</a></li>
+                            <li><a href="contact.html" class="text-secondary text-decoration-none"><i class="fas fa-chevron-right me-2 small"></i>Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <h6 class="footer-heading fw-bold mb-4">My Services</h6>
+                        <ul class="footer-links list-unstyled">
+                            <li class="mb-2"><a href="service.html" class="text-secondary text-decoration-none"><i class="fas fa-chevron-right me-2 small"></i>Web Development</a></li>
+                            <li class="mb-2"><a href="service.html" class="text-secondary text-decoration-none"><i class="fas fa-chevron-right me-2 small"></i>UI/UX Design</a></li>
+                            <li class="mb-2"><a href="service.html" class="text-secondary text-decoration-none"><i class="fas fa-chevron-right me-2 small"></i>SEO Optimization</a></li>
+                            <li class="mb-2"><a href="service.html" class="text-secondary text-decoration-none"><i class="fas fa-chevron-right me-2 small"></i>E-Commerce</a></li>
+                            <li><a href="service.html" class="text-secondary text-decoration-none"><i class="fas fa-chevron-right me-2 small"></i>Maintenance</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <h6 class="footer-heading fw-bold mb-4">Contact Info</h6>
+                        <div class="footer-contact-item d-flex align-items-start mb-3 text-secondary">
+                            <i class="fas fa-map-marker-alt mt-1 me-3"></i>
+                            <span>123 Tech Street, Gulshan, Dhaka-1212, Bangladesh</span>
+                        </div>
+                        <div class="footer-contact-item d-flex align-items-center mb-3 text-secondary">
+                            <i class="fas fa-phone me-3"></i>
+                            <span>+880 1700-000000</span>
+                        </div>
+                        <div class="footer-contact-item d-flex align-items-center text-secondary">
+                            <i class="fas fa-envelope me-3"></i>
+                            <span>dristy.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom py-3 bg-gra">y
+            <div class="container text-center text-secondary small">
+                <p class="mb-0">&copy; 2025 Mobasshira Akter Dristy. All Rights Reserved. | <span id="live-datetime"></span></p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="back-to-top" aria-label="Back to top" class="position-fixed bottom-0 end-0 m-4 rounded-circle shadow p-3" style="display: none; z-index: 99;"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        // Simple back to top functionality
+        window.onscroll = function() {
+            let topBtn = document.getElementById("back-to-top");
+            if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
+                topBtn.style.display = "block";
+            } else {
+                topBtn.style.display = "none";
+            }
+        };
+        document.getElementById("back-to-top").onclick = function() {
+            document.body.scrollTop = 0;
+            document.documentElement.scrollTop = 0;
+        };
+    </script>
+</body>
+
+</html>
